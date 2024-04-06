@@ -4,4 +4,5 @@ Used articles:
 * Details Panel Customization http://kantandev.com/articles/details-panel-customization
 * Customizing Detail Panels https://unrealcommunity.wiki/customizing-detail-panels-g529msrd
 * Exploring Unreal's physics framework https://itscai.us/blog/post/ue-physics-framework/
+* Contact modification https://forums.unrealengine.com/t/chaos-contact-modification/517748
 
