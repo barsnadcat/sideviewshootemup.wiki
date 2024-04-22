@@ -7,4 +7,5 @@ Used articles:
 * Contact modification https://forums.unrealengine.com/t/chaos-contact-modification/517748
 * Fracturing: Clusters and geometry collections https://dev.epicgames.com/community/learning/tutorials/k84m/chaos-destruction-fracture-and-clustering
 * Cluster union: https://www.youtube.com/watch?v=WPsRfZ8rxOg
+* Introduction to Networked Physics https://gafferongames.com/post/introduction_to_networked_physics/
 
